@@ -64,7 +64,7 @@ jobs:
 #         python compareplaylists.py    
 
       - name: Upload Results to artifacts 📤
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
            name: playlistchecked
            path: playlistchecked.m3u8
